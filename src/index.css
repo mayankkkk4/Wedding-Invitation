@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf6ef;
+    color: #2e221b;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Lora', 'Noto Serif Devanagari', Georgia, serif;
+    overflow-x: hidden;
+    background-color: #faf6ef;
+  }
+
+  html[lang='hi'] body {
+    font-family: 'Noto Serif Devanagari', 'Tiro Devanagari Hindi', Georgia, serif;
+  }
+
+  ::selection {
+    background-color: #e9dcc0;
+    color: #2e221b;
+  }
+}
+
+/* Traditional fine paper grain texture (subtle, pure CSS) */
+.paper-grain {
+  background-image:
+    radial-gradient(rgba(140, 106, 46, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(107, 74, 52, 0.035) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Double-line antique gold stationery border */
+.gold-frame-outer {
+  border: 1px solid rgba(179, 139, 69, 0.55);
+  box-shadow: inset 0 0 0 6px #faf6ef, inset 0 0 0 7px rgba(179, 139, 69, 0.35);
+}
+
+.gold-frame-soft {
+  border: 1px solid rgba(179, 139, 69, 0.42);
+}
+
+/* Gentle subtle Ken Burns drift for background wedding photographs */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1.0);
+  }
+  50% {
+    transform: scale(1.055);
+  }
+  100% {
+    transform: scale(1.0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle breathing scroll line */
+@keyframes scrollPulse {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.animate-scroll-line {
+  transform-origin: top;
+  animation: scrollPulse 2.4s ease-in-out infinite;
+}
+
+/* Subtle golden shimmer button sheen on hover */
+.btn-heritage {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.btn-heritage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 248, 232, 0.28) 50%,
+    transparent 80%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-heritage:hover::after {
+  transform: translateX(120%);
+}

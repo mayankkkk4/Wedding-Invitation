@@ -72,7 +72,3 @@ Visit the live website to explore the complete wedding invitation experience.
 Created with love to make a special wedding celebration more memorable.
 
 ---
-
-<p align="center">
-  Made with ❤️
-</p>

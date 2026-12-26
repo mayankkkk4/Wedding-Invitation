@@ -1,74 +1,59 @@
-# 💍 Digital Wedding Invitation Website
+# Indian Wedding Invitation Website
 
-A beautiful and elegant digital wedding invitation website designed to celebrate a special occasion.
+A premium, responsive, bilingual (**English & Hindi**) traditional Indian wedding invitation built with React, TypeScript, Tailwind CSS, and Framer Motion.
 
-This website provides a modern and interactive way to share wedding invitations with friends, family, and loved ones through a simple link.
+## Features
 
-## 🌐 Live Website
+- **Traditional Aesthetic**: Warm cream, ivory, beige, muted antique gold, and soft pastel accents with hand-crafted SVG floral corner ornaments, Ganesh emblem, and ornamental dividers.
+- **Six Seamless Sections**:
+  1. **Welcome / Opening Screen**: Full-screen invitation cover with `॥ श्री गणेशाय नमः ॥`, couple names, wedding date, and animated **Open Invitation** reveal.
+  2. **Main Wedding Homepage**: Full-screen editorial wedding hero with scroll indicator.
+  3. **Live Wedding Countdown**: Real-time countdown (Days, Hours, Minutes, Seconds) that updates every second and shows a celebratory message after the wedding date passes.
+  4. **Traditional Wedding Invitation Card**: Printed-stationery appearance with Ganesh Vandana, parents' names, ceremony schedule, floral borders, and a working **Download Invitation PDF** button (supports both English & Hindi Devanagari fonts).
+  5. **Wedding Location**: Venue name, full address, embedded Google Map, and working **Get Directions** link.
+  6. **Thank You Section**: Graceful closing section with couple names and wedding date.
+- **Global Wedding Photo Background Slideshow**: Crossfading full-bleed wedding photographs across every section with subtle Ken Burns drift and readability overlays.
+- **Bilingual Support (English & Hindi only)**: Instant language switching with no page reload.
+- **Zero Background Music**: Clean, respectful invitation experience with no audio or music controls.
 
-**[Visit Wedding Invitation](https://ganeshandgayatri.vercel.app/)**
+## Easy Customization
 
-## ✨ Features
+### 1. Edit Wedding Details
+Open [`src/config/weddingConfig.ts`](src/config/weddingConfig.ts) to customize everything in one place:
+- Groom & bride names (English & Hindi)
+- Parents' & grandparents' names
+- Wedding date & time (`weddingDateISO` powers the live countdown)
+- Ceremony schedule
+- Venue name, address, Google Maps embed URL, and directions link
+- Section background photos & slideshow interval
+- All invitation text in English & Hindi
 
-- 💌 **Digital Wedding Invitation** – A beautiful online wedding invitation.
-- ❤️ **Couple Introduction** – Dedicated presentation of the bride and groom.
-- 📅 **Wedding Details** – Information about the wedding celebration.
-- 📱 **Responsive Design** – Optimized for mobile, tablet, and desktop devices.
-- 🎨 **Elegant UI** – Attractive design with a wedding-inspired theme.
-- 🌍 **Easy Sharing** – Share the invitation with anyone using a website link.
-- 🖼️ **Visual Experience** – Wedding-themed visuals and photography.
+### 2. Replace Wedding Photographs
+Replace the files inside `public/images/` using the exact same filenames:
 
-## 🎯 Project Purpose
+```
+public/
+  images/
+    couple-1.jpg
+    couple-2.jpg
+    couple-3.jpg
+    couple-4.jpg
+    venue.jpg
+    invitation-bg.jpg
+```
 
-The main purpose of this project is to replace traditional invitation sharing with a modern digital experience.
+## Development & Build
 
-Instead of sending physical invitation cards, guests can access the wedding invitation anytime and anywhere through their smartphones or computers.
+```bash
+npm install
+npm run dev
+npm run build
+```
 
-## 🛠️ Technologies Used
+On Windows PowerShell where script execution policy restricts `npm.ps1`, use `npm.cmd` instead:
 
-- HTML5
-- CSS3
-- JavaScript
-- [Add framework or library, if applicable]
-
-## 🚀 Deployment
-
-The website is deployed using **Vercel**.
-
-**Live URL:** https://ganeshandgayatri.vercel.app/
-
-## 📸 Website Preview
-
-Visit the live website to explore the complete wedding invitation experience.
-
-## 💻 Run Locally
-
-1. Clone the repository:
-
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
-
-2. Navigate to the project folder:
-
-   ```bash
-   cd YOUR_PROJECT_FOLDER
-   ```
-
-3. Install dependencies (if applicable):
-
-   ```bash
-   npm install
-   ```
-
-4. Start the development server:
-
-   ```bash
-   npm run dev
-   ```
-
-## ❤️ Acknowledgement
-
-Created with love to make a special wedding celebration more memorable.
-
----
+```powershell
+npm.cmd install
+npm.cmd run dev
+npm.cmd run build
+```
